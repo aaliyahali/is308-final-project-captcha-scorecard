@@ -1,0 +1,41 @@
+<!-- Methods & Sources. Plain HTML fragment; build.py wraps it in the layout and inserts the criteria and ratings tables where the placeholders are. -->
+<h2 id="what">What we tested</h2>
+<p>We audited four CAPTCHAs on their public demo pages against 10 WCAG 2.2 success criteria. We focused on the two groups most often blocked by CAPTCHAs: screen-reader users (blind and low-vision) and keyboard-only users (including people with motor impairments).</p>
+
+<h2 id="criteria">The 10 criteria</h2>
+{{CRITERIA_TABLE}}
+
+<h2 id="ratings">Rating definitions</h2>
+{{RATINGS_LIST}}
+
+<h2 id="process">How we tested</h2>
+<ul>
+  <li><strong>Screen reader:</strong> VoiceOver on macOS.</li>
+  <li><strong>Keyboard only:</strong> mouse and trackpad disabled; Tab, Shift+Tab, Enter, Space and the arrow keys only.</li>
+  <li><strong>Zoom:</strong> built-in browser zoom at 200%.</li>
+  <li><strong>Automated first pass:</strong> axe DevTools and WAVE, to catch structural problems before manual testing.</li>
+  <li><strong>Cross-check:</strong> each of us re-tested the other's CAPTCHAs, and we settled any disagreements before publishing.</li>
+</ul>
+
+<h2 id="limits">Limitations</h2>
+<ul>
+  <li>We are not screen-reader users ourselves. Experienced users may move faster, or find problems we missed.</li>
+  <li>We tested one screen reader (VoiceOver) on one platform. Results may differ in NVDA, JAWS, or on mobile.</li>
+  <li>CAPTCHAs change how hard they are based on risk signals, so a different user may see a different challenge than we did.</li>
+  <li>Demo pages may not match how a given site has set up the same CAPTCHA (for example, whether hCaptcha's text challenge is turned on).</li>
+  <li>Results reflect the test dates shown on each CAPTCHA page.</li>
+</ul>
+
+<h2 id="references">References</h2>
+<ul class="refs">
+  <li>Bigham, J. P., &amp; Cavender, A. C. (2009). Evaluating existing audio CAPTCHAs and an interface optimized for non-visual use. <cite>Proceedings of CHI '09</cite>, 1829–1838. <a href="https://doi.org/10.1145/1518701.1518983">https://doi.org/10.1145/1518701.1518983</a></li>
+  <li>Bursztein, E., Bethard, S., Fabry, C., Mitchell, J. C., &amp; Jurafsky, D. (2010). How good are humans at solving CAPTCHAs? A large scale evaluation. <cite>IEEE Symposium on Security and Privacy</cite>, 399–413.</li>
+  <li>Gafni, R., &amp; Nagar, I. (2016). CAPTCHA: Impact on user experience of users with learning disabilities. <cite>Interdisciplinary Journal of e-Skills and Lifelong Learning, 12</cite>, 207–223.</li>
+  <li>Gaggi, O. (2022). A study on accessibility of Google reCAPTCHA systems. <cite>Proceedings of OASIS '22</cite>, ACM.</li>
+  <li>Lazar, J., Feng, J., Brooks, T., et al. (2012). The SoundsRight CAPTCHA: An improved approach to audio human interaction proofs for blind users. <cite>Proceedings of CHI '12</cite>, 2267–2276.</li>
+  <li>Sauer, G., Lazar, J., Hochheiser, H., &amp; Feng, J. (2010). Towards a universally usable human interaction proof: Evaluation of task completion strategies. <cite>ACM Transactions on Accessible Computing, 2</cite>(4).</li>
+  <li>Searles, A., Nakatsuka, Y., Ozturk, E., Paverd, A., Tsudik, G., &amp; Enkoji, A. (2023). An empirical study &amp; evaluation of modern CAPTCHAs. <cite>32nd USENIX Security Symposium</cite>, 3081–3097.</li>
+  <li>W3C Accessible Platform Architectures Working Group. <cite>Inaccessibility of CAPTCHA: Alternatives to visual Turing tests on the Web</cite>. W3C Group Note. <a href="https://www.w3.org/TR/turingtest/">https://www.w3.org/TR/turingtest/</a></li>
+  <li>WebAIM. (2024). <cite>Screen Reader User Survey #10 results</cite>. <a href="https://webaim.org/projects/screenreadersurvey10/">https://webaim.org/projects/screenreadersurvey10/</a></li>
+  <li>Yan, J., &amp; El Ahmad, A. S. (2008). Usability of CAPTCHAs or usability issues in CAPTCHA design. <cite>Proceedings of SOUPS '08</cite>, 44–52.</li>
+</ul>
