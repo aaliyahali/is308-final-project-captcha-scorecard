@@ -87,22 +87,22 @@
       "test_date": "November 29, 2026",
       "demo_url": "https://accounts.hcaptcha.com/demo",
       "tools": "VoiceOver (macOS), keyboard only (mouse disabled), browser zoom 200%, automated first pass in the browser",
-      "overall": "On the demo we tested, the challenge was a visual drag-and-drop with no accessible alternative in sight, making it one of the hardest for both groups.",
+      "overall": "The CAPTCHA itself is a visual drag-and-drop that VoiceOver can't describe. There is a way through, an accessibility cookie, but only if the user knows about it and signs up with hCaptcha first.",
       "best_for": "Sites willing to enable the text-based accessibility challenge.",
-      "watch_out_for": "Drag-and-drop image challenges; the accessibility option not appearing unless the site owner sets it up.",
+      "watch_out_for": "Drag-and-drop image challenges; the accessibility route requiring a separate sign-up that most users won't know about.",
       "experience": {
-        "screen_reader": "Very hard. The challenge was a visual test: drag an image into place. VoiceOver couldn't describe the icon that needed to be dragged, so a blind or low-vision user would have very little to go on.",
+        "screen_reader": "Very hard on its own. The challenge was a visual test: drag an image into place, and VoiceOver couldn't describe the icon that needed to be dragged. We could only get through after signing up for hCaptcha's accessibility cookie. The sign-up worked with VoiceOver, but it's an extra step sighted users never have to take.",
         "keyboard": "Also challenging. The drag-and-drop step is hard to recreate without a mouse, and we only barely finished."
       },
       "claims_vs_found": {
         "claim": "hCaptcha says users can choose a text-based Accessibility Challenge from the widget menu when the site enables it, or register for an accessibility cookie that lets them pass automatically or get a text challenge.",
-        "found": "We didn't see an accessibility or text-challenge option on the demo page, so the accessibility routes hCaptcha describes weren't available to us during testing."
+        "found": "hCaptcha's accessibility cookie does work. The link is in the widget, the sign-up worked with VoiceOver, and the cookie got us past the CAPTCHA. But using VoiceOver alone, without signing up first, we couldn't pass the CAPTCHA itself. The accessible path exists, but it puts the extra work on the disabled user: leave the site, register with an email address, and come back."
       },
       "results": {
         "1.1.1": {
-          "rating": "fail",
+          "rating": "partial",
           "verified": true,
-          "note": "The challenge was a visual drag-and-drop; VoiceOver couldn't describe the icon to drag, and we saw no text or accessibility option on the demo."
+          "note": "VoiceOver can't describe the drag-and-drop puzzle. A non-visual route exists only through an accessibility cookie you sign up for separately; with it, we got through."
         },
         "1.3.1": {
           "rating": "fail",
@@ -140,9 +140,9 @@
           "note": "The checkbox is about 33 CSS pixels, but the Privacy and Terms links are much smaller than 24 pixels and sit close together."
         },
         "3.3.8": {
-          "rating": "fail",
+          "rating": "partial",
           "verified": true,
-          "note": "The only path we found was a visual drag-and-drop puzzle, with no alternative."
+          "note": "The accessibility cookie skips the puzzle, but only after registering with hCaptcha by email. Without it, the only path is the drag-and-drop puzzle."
         },
         "4.1.2": {
           "rating": "partial",
