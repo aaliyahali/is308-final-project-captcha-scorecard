@@ -109,12 +109,4 @@ Before opening a pull request, Tab through your page with the mouse off and list
 | Nov 30 | Presentation slides drafted; agree who presents what |
 | Dec 1 | Submit to Canvas (submitter: ______) |
 
-## Presentation (Part 3)
 
-| Section | Presenter |
-|---|---|
-| The problem and the research numbers | ______ |
-| How we tested + live demo of a CAPTCHA with VoiceOver or keyboard | Aaliyah |
-| Scorecard results | Aaliyah |
-| Developer checklist and what it would take to implement | Anya |
-| Limitations and next steps | ______ |

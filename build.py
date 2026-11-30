@@ -128,7 +128,7 @@ def page(filename, title, body, current=None, lede=None, kicker=None):
 <footer class="site-footer">
   <div class="wrap footer-row">
     <div>
-      <p><strong>About this project.</strong> Made by Aaliyah Ali and Anya Acharya for Designing Inclusive Information Technologies at the University of Illinois Urbana-Champaign, fall 2026.</p>
+      <p><strong>About this project.</strong> Made by Aaliyah Ali and Anya Acharya for IS308 at the University of Illinois Urbana-Champaign, Fall 2026.</p>
       <p>Last updated {updated}.</p>
     </div>
     <p>Think we got a rating wrong? <a href="{repo}/issues/new/choose">Tell us on GitHub</a>.</p>
