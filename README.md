@@ -25,9 +25,7 @@ The site itself is built to meet WCAG 2.2 AA.
 | Aaliyah Ali | Home page and Part 1 (scorecard comparison and the four CAPTCHA pages); ran all four CAPTCHA tests |
 | Anya Acharya | Part 2 (developer checklist) and Methods & Sources; cross-checked the test ratings |
 
-Created for Designing Inclusive Information Technologies, University of Illinois Urbana-Champaign, Fall 2026.
-
-## Suggesting feedback and changes
+## Suggesting feedback and changes for future work
 
 We welcome corrections, especially from screen-reader and keyboard-only users.
 
